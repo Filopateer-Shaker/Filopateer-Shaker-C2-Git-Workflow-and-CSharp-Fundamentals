@@ -66,8 +66,11 @@ if (isValid)
     original_commission = original_commission - deduction;
     
     // ========== REPORT ==========
-    Console.WriteLine("Employee name : " + Employee_name);
-    Console.WriteLine("Net sales :  " + net_sales);
+    Console.WriteLine("==========================================");
+    Console.WriteLine("               SALES REPORT               ");
+    Console.WriteLine("==========================================");
+    Console.WriteLine($"Employee Name      : {Employee_name}");
+    Console.WriteLine($"Basic Salary       : {Basic_monthly_salary:N2} EGP");
 }
 else
 {
