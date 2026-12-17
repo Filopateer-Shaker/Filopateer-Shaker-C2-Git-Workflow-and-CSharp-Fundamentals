@@ -37,6 +37,7 @@ if (isValid)
     decimal net_sales = Gross_monthly_sales_revenue - Returned_products_value ;
     decimal target_achievement = ( net_sales / Monthly_sales_target ) * 100;
     decimal rate;
+    decimal return_rate = Returned_products_value / Gross_monthly_sales_revenue * 100;
     if (target_achievement > 50)
     {
         rate = 0;
@@ -54,6 +55,15 @@ if (isValid)
         rate = 0.08m;
     }
     decimal original_commission = (net_sales * rate);
+
+    decimal deduction = 0;
+    
+    if (return_rate > 10)
+    {
+        deduction = original_commission / 2 ;
+    }
+
+    original_commission = original_commission - deduction;
     
     // ========== REPORT ==========
     Console.WriteLine("Employee name : " + Employee_name);
