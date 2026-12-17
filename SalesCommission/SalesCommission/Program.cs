@@ -81,7 +81,7 @@ if (isValid)
     
     // ========== REPORT ==========
     Console.WriteLine("==========================================");
-    Console.WriteLine("               MONTHLY COMPENSATION REPORT               ");
+    Console.WriteLine("               MONTHLY SALES COMPENSATION REPORT               ");
     Console.WriteLine("==========================================");
     Console.WriteLine($"Employee Name      : {Employee_name}");
     Console.WriteLine($"Basic Salary       : {Basic_monthly_salary:N2} EGP");
