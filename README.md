@@ -5,6 +5,6 @@ A C# console simulation that validates monthly sales inputs, calculates tiered c
 ## How to Run
 
 ```bash
-cd SalesCommission/SalesCommission
+cd SalesCommission
 dotnet run
 ```
