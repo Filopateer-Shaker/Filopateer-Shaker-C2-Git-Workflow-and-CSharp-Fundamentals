@@ -51,7 +51,7 @@ if (isValid)
     {
         Performance_bonus = 2000m;
     }
-    if (target_achievement > 50)
+    if (target_achievement < 50)
     {
         rate = 0;
     }
