@@ -7,7 +7,7 @@ decimal Monthly_sales_target = 120_000m;
 
 // ========== VALIDATION ==========
  
-bool isValid = false;
+bool isValid = true;
 string errorMessage = "";
 
 if (Basic_monthly_salary < 0)
@@ -71,6 +71,12 @@ if (isValid)
     Console.WriteLine("==========================================");
     Console.WriteLine($"Employee Name      : {Employee_name}");
     Console.WriteLine($"Basic Salary       : {Basic_monthly_salary:N2} EGP");
+    Console.WriteLine("------------------------------------------");
+    Console.WriteLine($"Gross Sales        : {Gross_monthly_sales_revenue:N2} EGP");
+    Console.WriteLine($"Returned Products  : {Returned_products_value:N2} EGP");
+    Console.WriteLine($"Net Sales          : {net_sales:N2} EGP");
+    Console.WriteLine($"Monthly Target     : {Monthly_sales_target:N2} EGP");
+    Console.WriteLine($"Target Achievement : {target_achievement:N2}%");
 }
 else
 {
