@@ -1,0 +1,5 @@
+SalesCommission/.idea/
+SalesCommission/bin/
+SalesCommission/obj/
+*.slnx
+**/GlobalUsings.cs

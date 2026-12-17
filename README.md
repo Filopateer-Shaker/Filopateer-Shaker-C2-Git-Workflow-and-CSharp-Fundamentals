@@ -1,2 +1,10 @@
-# Filopateer-Shaker-C2-Git-Workflow-and-CSharp-Fundamentals
-Assignment repo for assignment/1-16 ([C2] Git Workflow and CSharp Fundamentals)
+# Sales Commission
+
+A C# console simulation that validates monthly sales inputs, calculates tiered commissions, return penalties, and performance bonuses, and prints a compensation report.
+
+## How to Run
+
+```bash
+cd SalesCommission
+dotnet run
+```
