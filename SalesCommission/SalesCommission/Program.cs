@@ -12,22 +12,27 @@ string errorMessage = "";
 
 if (Basic_monthly_salary < 0)
 {
+    isValid = false;
     errorMessage = "Error: Basic salary cannot be negative.";
 }
 else if (Gross_monthly_sales_revenue < 0)
 {
+    isValid = false;
     errorMessage = "Error: Gross sales cannot be negative.";
 }
 else if (Returned_products_value < 0)
 {
+    isValid = false;
     errorMessage = "Error: Returned products value cannot be negative.";
 }
 else if (Returned_products_value > Gross_monthly_sales_revenue)
 {
+    isValid = false;
     errorMessage = "Error: Returned products value cannot exceed gross sales.";
 }
 else if (Monthly_sales_target <= 0)
 {
+    isValid = false;
     errorMessage = "Error: Monthly target must be greater than zero.";
 }
 
@@ -87,11 +92,11 @@ if (isValid)
     }
     else if (target_achievement >= 100m)
     {
-        performance_status = "Exceeds Expectations";
+        performance_status = "Target Achieved";
     }
     else if (target_achievement >= 50m)
     {
-        performance_status = "Meets Expectations";
+        performance_status = "Below Target";
     }
     else
     {
