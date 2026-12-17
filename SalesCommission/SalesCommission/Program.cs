@@ -49,7 +49,7 @@ if (isValid)
     decimal Performance_bonus = 0;
     if (target_achievement >= 150 && return_rate <= 5)
     {
-        Performance_bonus = 2000m;
+        Performance_bonus = 3000m;
     }
     if (target_achievement < 50)
     {
