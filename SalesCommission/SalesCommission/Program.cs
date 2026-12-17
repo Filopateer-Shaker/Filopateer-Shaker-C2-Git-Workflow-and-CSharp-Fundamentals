@@ -37,7 +37,15 @@ if (isValid)
     decimal net_sales = Gross_monthly_sales_revenue - Returned_products_value ;
     decimal target_achievement = ( net_sales / Monthly_sales_target ) * 100;
     decimal rate;
-    decimal return_rate = Returned_products_value / Gross_monthly_sales_revenue * 100;
+    decimal return_rate ;
+    if (Gross_monthly_sales_revenue == 0)
+    {
+        return_rate = 0;
+    }
+    else
+    {
+        return_rate = Returned_products_value / Gross_monthly_sales_revenue * 100;
+    }
     if (target_achievement > 50)
     {
         rate = 0;
