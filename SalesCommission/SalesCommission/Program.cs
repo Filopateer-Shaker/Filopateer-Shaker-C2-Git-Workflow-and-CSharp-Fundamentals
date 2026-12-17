@@ -46,6 +46,11 @@ if (isValid)
     {
         return_rate = Returned_products_value / Gross_monthly_sales_revenue * 100;
     }
+    decimal Performance_bonus = 0;
+    if (target_achievement >= 150 && return_rate <= 5)
+    {
+        Performance_bonus = 2000m;
+    }
     if (target_achievement > 50)
     {
         rate = 0;
@@ -71,7 +76,8 @@ if (isValid)
         deduction = original_commission / 2 ;
     }
 
-    original_commission = original_commission - deduction;
+    decimal final_commission = original_commission - deduction;
+    decimal final_compensation = (Basic_monthly_salary + final_commission + Performance_bonus);
     
     // ========== REPORT ==========
     Console.WriteLine("==========================================");
@@ -90,7 +96,9 @@ if (isValid)
     Console.WriteLine($"Commission Rate     : {rate * 100:0.##}%");
     Console.WriteLine($"Original Commission : {original_commission:N2} EGP");
     Console.WriteLine($"Commission Deduction: {deduction:N2} EGP");
-    Console.WriteLine($"Final Commission    : {original_commission:N2} EGP");
+    Console.WriteLine($"Final Commission    : {final_commission:N2} EGP");
+    Console.WriteLine($"Performance Bonus   : {Performance_bonus:N2} EGP");
+    Console.WriteLine($"Final Compensation  : {final_compensation:N2} EGP");
 }
 else
 {
